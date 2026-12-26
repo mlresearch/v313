@@ -10,7 +10,7 @@ abstract: 'In this work, we develop a collection of novel methods for the entrop
   also propose a momentum-equipped method with provable accelerated guarantees through
   this viewpoint, akin to those in the Euclidean setting. The broader framework we
   develop based on optimisation over the joint distributions also finds an analogue
-  in the dynamical Schr{ö}dinger bridge problem.'
+  in the dynamical Schrödinger bridge problem.'
 openreview: moNTDlFJKu
 layout: inproceedings
 series: Proceedings of Machine Learning Research
